@@ -1,0 +1,10 @@
+openai
+pyttsx3
+SpeechRecognition
+pyaudio
+pytesseract
+Pillow
+python-dotenv
+pdfplumber
+numpy
+python-docx

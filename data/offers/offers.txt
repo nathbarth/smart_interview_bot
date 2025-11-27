@@ -1,0 +1,25 @@
+Bonjour,
+
+Bonne nouvelle ! Nous avons trouvé une opportunité qui correspond à votre profil :
+
+📋 Poste : Data Analyst - Senior
+🏢 Entreprise : HomeExchange
+📊 Taux de correspondance : 75%
+
+Description :
+Nous recherchons un profil expérimenté, capable de prendre en main des sujets complexes avec autonomie, hauteur de vue et proactivité. L’équipe est actuellement composée de : Quentin, Rémi & Vincent - Data Engineer Christopher, Leeroy & Guillaume - Data Analyst Alexandre & Alexandre - Data Scientist Soizic - Chief Data Officer Nous cherchons donc une nouvelle pépite pour rejoindre cette belle équipe! Vos missions principales seront les suivantes : Business monitoring Mise en place des flux et m…
+
+Compétences requises :
+sql, python, data analysis, data visualization
+
+✅ Vos compétences correspondantes (3/4) :
+sql, python, data visualization
+
+📚 Compétences à développer pour un match à 100% (1) :
+data analysis
+
+💡 Conseil : Développer ces compétences augmenterait vos chances d'obtenir ce poste.
+
+        Ce poste semble bien correspondre à votre profil. Veuillez le consulter et envisager de postuler si vous êtes intéressé.
+
+
